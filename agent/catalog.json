@@ -1,0 +1,56 @@
+[
+  {
+    "topic": "pension",
+    "task": "apply",
+    "name": "Bihar Social Welfare • MVPY",
+    "url": "https://betastate.bihar.gov.in/socialwelfare/DyPageView?PageTitleID=1630",
+    "tags": "pension eligibility apply age old elderly vridh pensioner pension yojana eligible आवेदन पेंशन पेंशनर उम्र पात्रता वृद्ध",
+    "en": "Bihar’s Mukhyamantri Vridhjan Pension Yojana lists an age threshold of 60. Use SSPMIS to review registration. The department checks the remaining conditions.",
+    "hi": "बिहार की मुख्यमंत्री वृद्धजन पेंशन योजना में आयु सीमा 60 वर्ष है। पंजीकरण के लिए SSPMIS देखें। बाकी शर्तों की जाँच विभाग करता है।"
+  },
+  {
+    "topic": "pension",
+    "task": "status",
+    "name": "Bihar SSPMIS",
+    "url": "https://www.sspmis.bihar.gov.in/",
+    "tags": "pension payment status check delayed missing money nahi mili पैसा पेंशन भुगतान स्थिति रुकी नहीं",
+    "en": "Open Bihar SSPMIS and choose Beneficiary Status, then Search Beneficiary Status. Enter any required identifiers only on the official portal. For a missing payment, ask the local social security office to review the record.",
+    "hi": "बिहार SSPMIS में Beneficiary Status और फिर Search Beneficiary Status चुनें। पहचान विवरण केवल सरकारी पोर्टल पर भरें। भुगतान रुका हो तो स्थानीय सामाजिक सुरक्षा कार्यालय से जाँच करवाएँ।"
+  },
+  {
+    "topic": "ration",
+    "task": "apply",
+    "name": "Bihar Food & Consumer Protection",
+    "url": "https://epds.bihar.gov.in/",
+    "tags": "ration rashan card change update add name new family member apply राशन कार्ड नाम परिवार जोड़ आवेदन",
+    "en": "Bihar’s ePDS notice directs card creation, family splits and member changes to Smart PDS 2.0. Check the notice and ask your local supply office for the current application route.",
+    "hi": "बिहार ePDS की सूचना के अनुसार नया कार्ड, परिवार का विभाजन और नाम में बदलाव Smart PDS 2.0 से होते हैं। वर्तमान प्रक्रिया स्थानीय आपूर्ति कार्यालय से पूछें।"
+  },
+  {
+    "topic": "ration",
+    "task": "complaint",
+    "name": "Bihar Lok Shikayat",
+    "url": "https://lokshikayat.bihar.gov.in/",
+    "tags": "ration rashan denied complaint grievance dealer shop refusal no grain nahi mila kam shikayat राशन शिकायत नहीं मिला डीलर कम दुकान",
+    "en": "For a ration complaint, note the date, shop and what you received. Check Bihar Lok Shikayat for the official complaint route and keep the official receipt. A demo request here only reaches the prototype dashboard.",
+    "hi": "राशन की शिकायत के लिए तारीख, दुकान और मिली मात्रा लिखें। बिहार लोक शिकायत पोर्टल पर प्रक्रिया देखें और सरकारी रसीद रखें। यहाँ का अनुरोध केवल डेमो डैशबोर्ड पर जाता है।"
+  },
+  {
+    "topic": "farm",
+    "task": "apply",
+    "name": "Bihar DBT Agriculture",
+    "url": "https://dbtagriculture.bihar.gov.in/",
+    "tags": "agriculture farming seed farmer subsidy beej bij kisan krishi kheti बीज कृषि किसान अनुदान सब्सिडी खेती",
+    "en": "Check the Bihar agriculture portal for current notices. Match your district, crop and season before using the relevant application link. Confirm the deadline and required documents in the current notice.",
+    "hi": "बिहार कृषि पोर्टल पर वर्तमान सूचना देखें। जिला, फसल और मौसम मिलाकर आवेदन लिंक चुनें। अंतिम तिथि और दस्तावेज़ की पुष्टि नवीनतम सूचना से करें।"
+  },
+  {
+    "topic": "farm",
+    "task": "status",
+    "name": "PM-KISAN",
+    "url": "https://pmkisan.gov.in/",
+    "tags": "pm kisan payment status installment kist paisa ekyc किसान किस्त पीएम स्थिति भुगतान पैसा",
+    "en": "On PM-KISAN, open Farmers Corner and select Know Your Status. Check your registration and eKYC on that portal. This demo cannot read payment records.",
+    "hi": "PM-KISAN में Farmers Corner से Know Your Status चुनें। पंजीकरण और eKYC उसी पोर्टल पर जाँचें। यह डेमो भुगतान रिकॉर्ड नहीं पढ़ सकता।"
+  }
+]

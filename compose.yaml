@@ -1,0 +1,18 @@
+services:
+  web:
+    build: .
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      AGENT_URL: http://agent:8000
+    depends_on: [agent]
+  agent:
+    build: ./agent
+    environment:
+      OFFICER_KEY: ${OFFICER_KEY:-local-demo}
+      DB_PATH: /data/cases.db
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.openai.com/v1}
+    volumes: ["cases:/data"]
+volumes:
+  cases:
